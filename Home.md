@@ -1,0 +1,14 @@
+### Docker Security Scan Open Source Tools
+* The Anchor engine is an open source project that inspects, analyzes, and certifies Docker images
+* It can Scan Both OS level and Non OS level vulnerability
+
+### Top Three Tools:
+* anchore-cli
+* Clair
+* OpenSCAP
+
+
+#### Commands:
+* docker-compose exec anchore-engine anchore-cli --u admin --p foobar image add openjdk:8-jre-alpine
+* docker-compose exec anchore-engine anchore-cli --u admin --p foobar image vuln openjdk:8-jre-alpine [os |non-os| all]
+* docker-compose exec anchore-engine anchore-cli --u admin --p foobar evaluate check openjdk:8-jre-alpine

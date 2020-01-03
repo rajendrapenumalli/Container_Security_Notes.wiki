@@ -1,6 +1,6 @@
 ### Docker Security Scan Open Source Tools
 * The Anchor engine is an open source project that inspects, analyzes, and certifies Docker images
-* It can Scan Both OS level and Non OS level vulnerability
+* It can scan both OS level and non OS level vulnerability
 
 ### Top Three Tools:
 * anchore-cli

@@ -33,5 +33,9 @@
 2. Support integration through REST APIs
 
 
-References:
+### References:
+*** Important**  https://anchore.com/container-security-cicd-pipeline-open-source/
 * https://opensource.com/article/18/8/tools-container-security
+* https://neuvector.com/container-security/continuous-container-security/
+### Tools
+* https://github.com/quay/clair

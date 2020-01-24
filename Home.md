@@ -2,6 +2,14 @@
 * The Anchor engine is an open source project that inspects, analyzes, and certifies Docker images
 * It can scan both OS level and non OS level vulnerability
 
+### Continuous Container Security Process;
+* Build 
+* Test Application
+* Build the container
+* Test the container for vulnerabilities
+* Check the vulnerabilities against allowed (whitelisted)ones, if everything is allowed pass, otherwise fail
+
+
 ### Top Three Tools:
 * anchore-cli
 * Clair
